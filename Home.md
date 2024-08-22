@@ -1,4 +1,4 @@
-Here's how you can structure the homepage for your Supernatural mod on a GitHub Wiki. This setup will be both informative and user-friendly, making it easy for players and developers to navigate:
+Welcome to the **Supernatural** Wiki page.
 
 ---
 
