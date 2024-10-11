@@ -2,7 +2,7 @@
 For those that are not wanting to try and discover the potion recipies themselves, you can use the below combinations to create unique and powerful potions.
 
 ## Love Potion
-Treatment Type: 
+Treatment Type:
 * Brewing
 Ingredients: 
 * Elderberries
