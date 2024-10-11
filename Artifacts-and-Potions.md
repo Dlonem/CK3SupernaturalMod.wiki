@@ -32,9 +32,7 @@ A classic potion for any aspiring sorceress, the Witch’s Brew is packed with h
 ## Witcher's Mutagen
 Inspired by *The Witcher* universe, this potent mutagen enhances life expectancy, prevents prowess decline from age, and boosts vassal contributions. With ingredients like Aconite, Hawthorn, and Mercury, it echoes the transformative power of the Witcher's mutagen.
 
-**Treatment Type**:  
-- Baking  
-
+**Treatment Type**: Baking  
 **Ingredients**:  
 - Aconite  
 - Hawthorn  
