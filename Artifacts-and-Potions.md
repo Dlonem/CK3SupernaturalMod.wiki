@@ -19,3 +19,15 @@ For those who don't want to discover the potion recipes themselves, here are the
 ## Witch's Brew
 **Treatment Type**: Brewing  
 **Ingredients**:  
+- Belladonna  
+- Sage  
+- Wormwood  
+
+## Witcher's Mutagen
+**Treatment Type**:  
+- Baking  
+
+**Ingredients**:  
+- Aconite  
+- Hawthorn  
+- Mercury  
