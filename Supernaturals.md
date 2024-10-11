@@ -1,9 +1,9 @@
-### Vampire
+# Vampire
 
-### Werewolf
+# Werewolf
 
-### Hybrid
+# Hybrid
 
-### Hunter
+# Hunter
 
-### Witch
+# Witch
