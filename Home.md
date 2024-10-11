@@ -47,7 +47,3 @@ For a deeper dive into the mod's mechanics and features, explore the following s
 Join the discussion, share your experiences, and get support on our [Steam Workshop Page](https://steamcommunity.com/sharedfiles/filedetails/?id=2856525601) or [Discord Server](https://discord.gg/vR5Tf7tADS).
 
 For developers and modders interested in contributing or learning more about the technical aspects of the mod, check out our [Developer Documentation](#).
-
----
-
-This structure should be easy to copy and paste into your GitHub Wiki. It provides a clear and concise overview of your mod while directing users to more detailed sections for in-depth information.
