@@ -5,7 +5,7 @@ For those who don't want to discover the potion recipes themselves, here are the
 ## Love Potion
 This mystical concoction enchants the heart of its target, drawing inspiration from ancient tales of forbidden love. Crafted with Elderberries, Myrrh, and Vervain, its charm is as irresistible as it is dangerous.
 
-**Treatment Type**: Brewing  
+**Treatment Type**: Grinding  
 **Ingredients**:  
 - Elderberries  
 - Myrrh  
